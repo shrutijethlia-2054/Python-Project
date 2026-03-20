@@ -1,0 +1,16 @@
+www
+mail
+ftp
+blog
+shop
+api
+dev
+test
+staging
+admin
+portal
+vpn
+cdn
+smtp
+pop
+imap
